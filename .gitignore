@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment
+.env
+!.env.example
+
+# Data (downloaded, not tracked)
+data/raw/
+data/synthetic/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# IDE — keep .idea for shared config, exclude user-specific files
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/shelf/
+# *.iml is tracked (contains source roots config)
+
+# macOS
+.DS_Store
+
+# Docker
+*.log
+
